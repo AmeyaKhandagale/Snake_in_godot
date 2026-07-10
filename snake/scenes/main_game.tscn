@@ -1,0 +1,369 @@
+[gd_scene format=3 uid="uid://chk66tvm6b8w7"]
+
+[ext_resource type="Script" uid="uid://dyb0v1ovroslm" path="res://scenes/scripts/main_game.gd" id="1_72e8q"]
+[ext_resource type="Texture2D" uid="uid://bpd5rbwyem20" path="res://Graphics/grass.png" id="1_s3esy"]
+[ext_resource type="PackedScene" uid="uid://dl7wtm4klyv4g" path="res://scenes/snake_tile.tscn" id="3_d2op2"]
+[ext_resource type="FontFile" uid="uid://b336oktqfdweb" path="res://Font/PoetsenOne-Regular.ttf" id="4_0rdsr"]
+[ext_resource type="AudioStream" uid="uid://chup2qbojkjqu" path="res://Sound/crunch.wav" id="5_ipu61"]
+
+[node name="MainGame" type="Node2D" unique_id=1916459505]
+script = ExtResource("1_72e8q")
+
+[node name="background" type="Node2D" parent="." unique_id=678709049]
+
+[node name="Grass1" type="Sprite2D" parent="background" unique_id=1598055189]
+position = Vector2(40, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass2" type="Sprite2D" parent="background" unique_id=298169626]
+position = Vector2(120, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass3" type="Sprite2D" parent="background" unique_id=1293812448]
+position = Vector2(200, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass4" type="Sprite2D" parent="background" unique_id=34927914]
+position = Vector2(280, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass5" type="Sprite2D" parent="background" unique_id=1015391455]
+position = Vector2(360, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass6" type="Sprite2D" parent="background" unique_id=1289751580]
+position = Vector2(440, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass7" type="Sprite2D" parent="background" unique_id=911371737]
+position = Vector2(520, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass8" type="Sprite2D" parent="background" unique_id=1288514803]
+position = Vector2(600, 40)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass9" type="Sprite2D" parent="background" unique_id=1677040422]
+position = Vector2(40, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass10" type="Sprite2D" parent="background" unique_id=1085831294]
+position = Vector2(120, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass11" type="Sprite2D" parent="background" unique_id=989159295]
+position = Vector2(200, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass12" type="Sprite2D" parent="background" unique_id=1500667498]
+position = Vector2(280, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass13" type="Sprite2D" parent="background" unique_id=1936468635]
+position = Vector2(360, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass14" type="Sprite2D" parent="background" unique_id=180496301]
+position = Vector2(440, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass15" type="Sprite2D" parent="background" unique_id=646845021]
+position = Vector2(520, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass16" type="Sprite2D" parent="background" unique_id=1821961739]
+position = Vector2(600, 120)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass17" type="Sprite2D" parent="background" unique_id=18056476]
+position = Vector2(40, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass18" type="Sprite2D" parent="background" unique_id=304715087]
+position = Vector2(120, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass19" type="Sprite2D" parent="background" unique_id=1368808229]
+position = Vector2(200, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass20" type="Sprite2D" parent="background" unique_id=711777214]
+position = Vector2(280, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass21" type="Sprite2D" parent="background" unique_id=2065250473]
+position = Vector2(360, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass22" type="Sprite2D" parent="background" unique_id=431561723]
+position = Vector2(440, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass23" type="Sprite2D" parent="background" unique_id=1892989912]
+position = Vector2(520, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass24" type="Sprite2D" parent="background" unique_id=9183700]
+position = Vector2(600, 200)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass25" type="Sprite2D" parent="background" unique_id=1550887750]
+position = Vector2(40, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass26" type="Sprite2D" parent="background" unique_id=1598630861]
+position = Vector2(120, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass27" type="Sprite2D" parent="background" unique_id=810714372]
+position = Vector2(200, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass28" type="Sprite2D" parent="background" unique_id=1841724275]
+position = Vector2(280, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass29" type="Sprite2D" parent="background" unique_id=1227053033]
+position = Vector2(360, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass30" type="Sprite2D" parent="background" unique_id=635990329]
+position = Vector2(440, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass31" type="Sprite2D" parent="background" unique_id=1983620830]
+position = Vector2(520, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass32" type="Sprite2D" parent="background" unique_id=579606562]
+position = Vector2(600, 280)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass33" type="Sprite2D" parent="background" unique_id=1154589705]
+position = Vector2(40, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass34" type="Sprite2D" parent="background" unique_id=232903139]
+position = Vector2(120, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass35" type="Sprite2D" parent="background" unique_id=595085735]
+position = Vector2(200, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass36" type="Sprite2D" parent="background" unique_id=644078324]
+position = Vector2(280, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass37" type="Sprite2D" parent="background" unique_id=1034611786]
+position = Vector2(360, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass38" type="Sprite2D" parent="background" unique_id=1065380331]
+position = Vector2(440, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass39" type="Sprite2D" parent="background" unique_id=110932389]
+position = Vector2(520, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass40" type="Sprite2D" parent="background" unique_id=1213127583]
+position = Vector2(600, 360)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass41" type="Sprite2D" parent="background" unique_id=2031357384]
+position = Vector2(40, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass42" type="Sprite2D" parent="background" unique_id=1436365239]
+position = Vector2(120, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass43" type="Sprite2D" parent="background" unique_id=828712311]
+position = Vector2(200, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass44" type="Sprite2D" parent="background" unique_id=1880782929]
+position = Vector2(280, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass45" type="Sprite2D" parent="background" unique_id=1573100037]
+position = Vector2(360, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass46" type="Sprite2D" parent="background" unique_id=1456483940]
+position = Vector2(440, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass47" type="Sprite2D" parent="background" unique_id=638856759]
+position = Vector2(520, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass48" type="Sprite2D" parent="background" unique_id=762114640]
+position = Vector2(600, 440)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass49" type="Sprite2D" parent="background" unique_id=899607566]
+position = Vector2(40, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass50" type="Sprite2D" parent="background" unique_id=501591508]
+position = Vector2(120, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass51" type="Sprite2D" parent="background" unique_id=1113083000]
+position = Vector2(200, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass52" type="Sprite2D" parent="background" unique_id=1088433230]
+position = Vector2(280, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass53" type="Sprite2D" parent="background" unique_id=1488268552]
+position = Vector2(360, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass54" type="Sprite2D" parent="background" unique_id=374278792]
+position = Vector2(440, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass55" type="Sprite2D" parent="background" unique_id=448886974]
+position = Vector2(520, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass56" type="Sprite2D" parent="background" unique_id=2054430446]
+position = Vector2(600, 520)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass57" type="Sprite2D" parent="background" unique_id=678615228]
+position = Vector2(40, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass58" type="Sprite2D" parent="background" unique_id=1812228947]
+position = Vector2(120, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass59" type="Sprite2D" parent="background" unique_id=364152705]
+position = Vector2(200, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass60" type="Sprite2D" parent="background" unique_id=1172973060]
+position = Vector2(280, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass61" type="Sprite2D" parent="background" unique_id=805597359]
+position = Vector2(360, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass62" type="Sprite2D" parent="background" unique_id=733060587]
+position = Vector2(440, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass63" type="Sprite2D" parent="background" unique_id=268061987]
+position = Vector2(520, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass64" type="Sprite2D" parent="background" unique_id=318401909]
+position = Vector2(600, 600)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass65" type="Sprite2D" parent="background" unique_id=1587347069]
+position = Vector2(40, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass66" type="Sprite2D" parent="background" unique_id=317326605]
+position = Vector2(120, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass67" type="Sprite2D" parent="background" unique_id=416779443]
+position = Vector2(200, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass68" type="Sprite2D" parent="background" unique_id=1601077490]
+position = Vector2(280, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass69" type="Sprite2D" parent="background" unique_id=332193736]
+position = Vector2(360, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass70" type="Sprite2D" parent="background" unique_id=416092717]
+position = Vector2(440, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass71" type="Sprite2D" parent="background" unique_id=1784441244]
+position = Vector2(520, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass72" type="Sprite2D" parent="background" unique_id=1887118664]
+position = Vector2(600, 680)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass73" type="Sprite2D" parent="background" unique_id=1368576545]
+position = Vector2(40, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass74" type="Sprite2D" parent="background" unique_id=982366045]
+position = Vector2(120, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass75" type="Sprite2D" parent="background" unique_id=2030726274]
+position = Vector2(200, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass76" type="Sprite2D" parent="background" unique_id=1085042867]
+position = Vector2(280, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass77" type="Sprite2D" parent="background" unique_id=389804470]
+position = Vector2(360, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass78" type="Sprite2D" parent="background" unique_id=88145392]
+position = Vector2(440, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass79" type="Sprite2D" parent="background" unique_id=809532971]
+position = Vector2(520, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Grass80" type="Sprite2D" parent="background" unique_id=154260550]
+position = Vector2(600, 760)
+texture = ExtResource("1_s3esy")
+
+[node name="Snake" type="Node2D" parent="." unique_id=766133077]
+
+[node name="SnakeTile1" parent="Snake" unique_id=1509315045 instance=ExtResource("3_d2op2")]
+position = Vector2(400, 400)
+
+[node name="SnakeTile2" parent="Snake" unique_id=606782223 instance=ExtResource("3_d2op2")]
+position = Vector2(440, 400)
+
+[node name="SnakeTile3" parent="Snake" unique_id=284848622 instance=ExtResource("3_d2op2")]
+position = Vector2(480, 400)
+
+[node name="Apples" type="Node2D" parent="." unique_id=1459664719]
+
+[node name="SnakePosUpdateTimer" type="Timer" parent="." unique_id=975051342]
+wait_time = 0.2
+autostart = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1136872173]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=2119795841]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_0rdsr")
+theme_override_font_sizes/font_size = 36
+text = "Score : "
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=34790423]
+stream = ExtResource("5_ipu61")
+
+[connection signal="timeout" from="SnakePosUpdateTimer" to="." method="_on_snake_pos_update_timer_timeout"]

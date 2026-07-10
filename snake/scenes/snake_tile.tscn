@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dl7wtm4klyv4g"]
+
+[ext_resource type="Texture2D" uid="uid://cn1kow6l7kehc" path="res://Graphics/Snake_spritesheet.png" id="1_oupub"]
+[ext_resource type="Script" uid="uid://c5o00xuv2r7ab" path="res://scenes/scripts/snake_tile.gd" id="2_ap4vd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ap4vd"]
+size = Vector2(32, 32)
+
+[node name="SnakeTile" type="Area2D" unique_id=1509315045]
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("2_ap4vd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1949653085]
+position = Vector2(20, 20)
+texture = ExtResource("1_oupub")
+hframes = 8
+vframes = 2
+frame = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=755202900]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_ap4vd")
